@@ -1,0 +1,29 @@
+{
+  "name": "@local/openrouter-balance",
+  "version": "1.1.0",
+  "type": "module",
+  "description": "Shows the remaining API credit and spend for OpenRouter, Polza AI, AITunnel, and ProxyAPI in the window header.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "README.ru.md",
+    "assets/**"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}

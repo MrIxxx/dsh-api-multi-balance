@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="OpenRouter balance">
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#0f172a"/>
+  <rect x="17" y="34" width="7" height="14" rx="3.5" fill="#38bdf8" opacity="0.55"/>
+  <rect x="28.5" y="25" width="7" height="23" rx="3.5" fill="#38bdf8" opacity="0.8"/>
+  <rect x="40" y="16" width="7" height="32" rx="3.5" fill="#4ade80"/>
+  <path d="M17 22h30" stroke="#4ade80" stroke-width="3" stroke-linecap="round" opacity="0.9"/>
+</svg>
