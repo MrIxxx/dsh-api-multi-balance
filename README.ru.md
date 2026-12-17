@@ -29,6 +29,30 @@
 | **AITunnel** | `sk-aitunnel-...` | Баланс аккаунта (`₽`) и бюджет ключа |
 | **ProxyAPI** | *выбор вручную* | Доступный баланс аккаунта (`₽`) |
 
+## Установка
+
+### Способ 1: Через интерфейс DSH (самый простой)
+1. Откройте раздел **Плагины** в DeepSeek Harness и нажмите **+ Добавить плагин** в правом верхнем углу.
+2. Вставьте в поле ввода ссылку на репозиторий GitHub:
+   ```text
+   https://github.com/MrIxxx/dsh-api-multi-balance
+   ```
+   *(или `github:MrIxxx/dsh-api-multi-balance`)*
+3. Нажмите **Установить** и при необходимости обновите окно (`Ctrl+R` / `F5`).
+
+### Способ 2: Через терминал (CLI)
+Выполните в терминале команду:
+```bash
+dsh plugin --profile web add "github:MrIxxx/dsh-api-multi-balance"
+```
+*(Если `dsh` не установлен глобально: `npx -p @deepseek-ai/dsh dsh plugin --profile web add "github:MrIxxx/dsh-api-multi-balance"`)*
+
+### Способ 3: Вручную
+1. Клонируйте или распакуйте архив репозитория в папку плагинов DSH:
+   - **Windows:** `C:\Users\<ИмяПользователя>\.dsh\plugins\dsh-api-multi-balance`
+   - **macOS / Linux:** `~/.dsh/plugins/dsh-api-multi-balance`
+2. Перезапустите DeepSeek Harness и включите плагин в разделе **Плагины**.
+
 ## Управление и настройки
 
 - **ЛКМ по плашке** — принудительное обновление данных (если ключ ещё не задан — открывает окно настроек).

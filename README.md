@@ -29,6 +29,30 @@ The plugin automatically detects your provider by its API key prefix (or lets yo
 | **AITunnel** | `sk-aitunnel-...` | Account balance (`₽`) and key budget |
 | **ProxyAPI** | *manual selection* | Available account balance (`₽`) |
 
+## Installation
+
+### Option 1: Via DSH UI (Easiest)
+1. Open **Plugins** in DeepSeek Harness and click **+ Add Plugin** in the top-right corner.
+2. Paste the GitHub repository URL into the input field:
+   ```text
+   https://github.com/MrIxxx/dsh-api-multi-balance
+   ```
+   *(or `github:MrIxxx/dsh-api-multi-balance`)*
+3. Click **Install**, then reload the window (`Ctrl+R` / `F5`) if needed.
+
+### Option 2: Via CLI
+Run the following command in your terminal:
+```bash
+dsh plugin --profile web add "github:MrIxxx/dsh-api-multi-balance"
+```
+*(Or if `dsh` is not installed globally: `npx -p @deepseek-ai/dsh dsh plugin --profile web add "github:MrIxxx/dsh-api-multi-balance"`)*
+
+### Option 3: Manual Installation
+1. Clone or extract this repository into your DSH plugins folder:
+   - **Windows:** `C:\Users\<YourName>\.dsh\plugins\dsh-api-multi-balance`
+   - **macOS / Linux:** `~/.dsh/plugins/dsh-api-multi-balance`
+2. Restart DeepSeek Harness and enable the plugin in **Plugins**.
+
 ## Controls & Settings
 
 - **Left-click on the plate** — force refresh data (opens settings if no API key is set yet).
